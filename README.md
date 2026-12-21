@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · Java精品源码-个人博客系统(带)**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/12.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/12.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -22,7 +21,7 @@
 <h2>技术架构</h2>
 <h3>1. 整体架构设计</h3>
 <p>项目采用经典的三层架构设计：表现层（JSP）、业务逻辑层（Spring Service/Controller）和数据持久层（MyBatis DAO）。由于项目标记为 <code>jsp</code> 类型且无明确的前后台路由配置信息，推测其为单体应用架构，所有页面渲染均在服务端完成。</p>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <h3>2. 核心技术选型理由</h3>
 <ul>
 <li><strong>Spring Framework (WebMVC/Core)</strong>: 提供依赖注入（DI）和面向切面编程（AOP）支持，简化组件管理。使用 <code>spring-webmvc</code> 处理 HTTP 请求分发，<code>aspectjweaver</code> 用于实现日志记录或事务管理等横切关注点。</li>
@@ -154,25 +153,25 @@
 <h2>六、功能模块截图</h2>
 <h3>前台用户端</h3>
 <h4>系统运行界面1</h4>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="系统运行界面1"></a></p>
+<p><img src="images/02.jpg" alt="系统运行界面1"></p>
 <h4>系统运行界面2</h4>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="系统运行界面2"></a></p>
+<p><img src="images/03.jpg" alt="系统运行界面2"></p>
 <h4>系统运行界面3</h4>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="系统运行界面3"></a></p>
+<p><img src="images/04.jpg" alt="系统运行界面3"></p>
 <h4>系统运行界面4</h4>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="系统运行界面4"></a></p>
+<p><img src="images/05.jpg" alt="系统运行界面4"></p>
 <h4>系统运行界面5</h4>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="系统运行界面5"></a></p>
+<p><img src="images/06.jpg" alt="系统运行界面5"></p>
 <h4>系统运行界面6</h4>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="系统运行界面6"></a></p>
+<p><img src="images/07.jpg" alt="系统运行界面6"></p>
 <h4>系统运行界面7</h4>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="系统运行界面7"></a></p>
+<p><img src="images/08.jpg" alt="系统运行界面7"></p>
 <h4>系统运行界面8</h4>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="系统运行界面8"></a></p>
+<p><img src="images/09.jpg" alt="系统运行界面8"></p>
 <h4>系统运行界面9</h4>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="系统运行界面9"></a></p>
+<p><img src="images/10.jpg" alt="系统运行界面9"></p>
 <h4>系统运行界面10</h4>
-<p><a href="https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github" title="查看完整源码"><img src="images/11.jpg" alt="系统运行界面10"></a></p>
+<p><img src="images/11.jpg" alt="系统运行界面10"></p>
 
 ---
 
@@ -181,9 +180,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | Java精品源码-个人博客系统(带) |
-| 运行截图 | 本文 11 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github](https://geekcode.top/archives/Java%E7%B2%BE%E5%93%81%E6%BA%90%E7%A0%81-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%B3%BB%E7%BB%9F-%E5%B8%A6?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 11 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
